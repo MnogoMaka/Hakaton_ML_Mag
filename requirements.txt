@@ -1,0 +1,14 @@
+flask
+jinja2
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+matplotlib
+seaborn
+tqdm
+notebook
+sentence-transformers
+torch
+transformers
+huggingface_hub==0.16.4
